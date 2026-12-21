@@ -165,7 +165,7 @@ rm -rf "<work_dir>"
 |--------|---------|------|
 | `scripts/video-info.sh` | Metadata, stream detection, tier | `<video_path>` |
 | `scripts/extract-frames.sh` | Frames, grids, scene detection, key frames | `<video_path> <out_dir> <fps> [max] [stream] [grid]` |
-| `scripts/extract-audio.sh` | Audio, silence detection, transcription | `<video_path> <out_dir> [model]` |
+| `scripts/extract-audio.sh` | Audio, silence detection, transcription | `<video_path> <out_dir> [model] [model_dir]` (model_dir defaults to `$WHISPER_MODEL_DIR`) |
 
 ## References
 

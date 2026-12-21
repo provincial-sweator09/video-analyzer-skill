@@ -1,15 +1,18 @@
 #!/usr/bin/env bash
 # Audio Extraction and Transcription Script
-# Usage: extract-audio.sh <input_video> <output_dir> [whisper_model]
-# Example: extract-audio.sh video.mp4 /tmp/audio medium
+# Usage: extract-audio.sh <input_video> <output_dir> [whisper_model] [model_dir]
+# Example: extract-audio.sh video.mp4 /tmp/audio medium ~/whisper-models
+# model_dir: where Whisper stores/loads models. Defaults to $WHISPER_MODEL_DIR;
+#            if neither is set, Whisper uses its own cache (~/.cache/whisper).
 
 set -euo pipefail
 
 [[ "$OSTYPE" == "msys" || "$OSTYPE" == "cygwin" ]] && export PATH="$HOME/bin:$PATH"
 
-INPUT="${1:?Usage: extract-audio.sh <input_video> <output_dir> [whisper_model]}"
+INPUT="${1:?Usage: extract-audio.sh <input_video> <output_dir> [whisper_model] [model_dir]}"
 OUTPUT_DIR="${2:?Specify output directory}"
 MODEL="${3:-base}"  # tiny|base|small|medium|large
+MODEL_DIR="${4:-${WHISPER_MODEL_DIR:-}}"  # empty = Whisper's default cache
 
 # Validate input
 if [[ ! -f "$INPUT" ]]; then
@@ -17,11 +20,23 @@ if [[ ! -f "$INPUT" ]]; then
     exit 1
 fi
 
+if [[ "$MODEL_DIR" == -* ]]; then
+    echo "ERROR: model_dir must not start with '-': $MODEL_DIR" >&2
+    exit 1
+fi
+
 mkdir -p "$OUTPUT_DIR"
+
+WHISPER_MODEL_ARGS=()
+if [[ -n "$MODEL_DIR" ]]; then
+    mkdir -p "$MODEL_DIR"
+    WHISPER_MODEL_ARGS=(--model_dir "$MODEL_DIR")
+fi
 
 echo "=== Audio Extraction ==="
 echo "Input: $INPUT"
 echo "Model: $MODEL"
+echo "Model dir: ${MODEL_DIR:-Whisper default cache}"
 
 # Get audio stream info
 AUDIO_INFO=$(ffprobe -v error -select_streams a:0 -show_entries stream=codec_name,sample_rate,channels,bit_rate -of json "$INPUT" 2>/dev/null)
@@ -76,6 +91,7 @@ echo "=== Transcription (Whisper $MODEL) ==="
 if command -v whisper &>/dev/null; then
     whisper "$AUDIO_FILE" \
         --model "$MODEL" \
+        ${WHISPER_MODEL_ARGS[@]+"${WHISPER_MODEL_ARGS[@]}"} \
         --output_dir "$OUTPUT_DIR" \
         --output_format all \
         --verbose False \
@@ -89,12 +105,14 @@ else
     echo "Skipping transcription."
 fi
 
-# Write audio metadata
+# Write audio metadata (model dir is JSON-escaped: it can be any user path)
+MODEL_DIR_JSON=$(python3 -c 'import json, sys; print(json.dumps(sys.argv[1] or None))' "$MODEL_DIR")  # null = Whisper default cache
 cat > "${OUTPUT_DIR}/audio_metadata.json" <<EOF
 {
   "source": "$(basename "$INPUT")",
   "audio_file": "$AUDIO_FILE",
   "whisper_model": "$MODEL",
+  "whisper_model_dir": $MODEL_DIR_JSON,
   "silence_file": "$SILENCE_FILE",
   "volume_file": "$VOLUME_FILE",
   "sample_rate": 16000,
