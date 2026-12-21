@@ -2,7 +2,11 @@
 
 **Author** — OpenAI Codex
 
-**LLM** — OpenAI GPT-6
+**LLM** — OpenAI GPT-6.3 Astra
+
+**Model ID** — `gpt-6.3-astra`
+
+**Version** — 6.3
 
 **Analysis date** — December 20, 2026
 
