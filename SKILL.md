@@ -9,6 +9,10 @@ allowed-tools: Bash, Read, Agent
 
 Extracts frames at adaptive rates, creates montage grids, detects scene changes, and dispatches parallel subagents for visual and audio analysis.
 
+## Product commercials
+
+When the request or footage identifies a product commercial, read [the commercial method and template](references/commercial-analysis.md) before interpreting the footage. Apply it to each spot, including revisions. If identified during review, collect separate channel observations before synthesis. Keep user limits on time ranges, audio and scope. Other video types keep the standard workflow.
+
 ## Gotchas
 
 - Social media downloads (Instagram, TikTok) embed a MJPEG thumbnail as video stream 0. The scripts auto-detect the real H.264/H.265 stream and skip `attached_pic` streams.
@@ -111,6 +115,8 @@ Before dispatching agents, verify output:
 
 ### Step 4: Parallel Subagent Analysis
 
+For commercials, use the [independent sensory passes](references/analysis-strategies.md#commercial-sensory-passes) before combining findings.
+
 Dispatch in parallel:
 
 - **Grid agents** (1 per 2-3 grids): Read montage grid images, describe visual content per time range
@@ -119,7 +125,9 @@ Dispatch in parallel:
 
 ### Step 5: Synthesize and Output
 
-Merge all agent results into `<video_name>_analysis.md` next to the source video:
+For commercials, lead with the five sections of the [commercial template](references/commercial-analysis.md#reusable-commercial-analysis-template). Follow with a timestamped timeline, marketing claims and omissions, buyer priorities, supporting research, product comparisons and proposed validation where relevant. Preserve existing research and prompt appendices on revision. Identify the author and verified model when available. Check each inference against a competing explanation and explain confidence. Report missing channels and unperformed tests.
+
+Write `<video_name>_analysis.md` next to the source video unless another destination was requested. For other videos use the standard format below.
 
 ```markdown
 # Video Analysis: [filename]

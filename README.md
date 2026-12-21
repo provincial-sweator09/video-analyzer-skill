@@ -103,6 +103,10 @@ The skill activates on:
 4. **Parallel subagents** — grid agents analyze montage grids, key frame agent analyzes scene-change moments, audio agent analyzes transcription.
 5. **Synthesis** — merges all results into a structured Markdown analysis document.
 
+## Product commercials
+
+For product ads the skill uses [Kansei and sensory engineering](references/commercial-analysis.md) to connect feelings to testable features. Each report includes metadata, a post-production audit, independent visual and audio impressions, a timestamped feature map with confidence reasons, and a surrogate validation plan. Existing timelines, buyer comparisons and research remain part of the report. The skill marks unavailable channels and separates proposed tests from measured evidence.
+
 ## Project Structure
 
 ```
@@ -111,6 +115,7 @@ video-analyzer-skill/
 ├── references/
 │   ├── ffmpeg-commands.md            # FFmpeg gotchas and non-obvious commands
 │   ├── transcription-guide.md        # Whisper model selection and troubleshooting
+│   ├── commercial-analysis.md        # Product commercial method and template
 │   └── analysis-strategies.md        # Subagent dispatch patterns and output template
 └── scripts/
     ├── video-info.sh                 # Metadata, stream detection, tier classification

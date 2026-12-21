@@ -30,6 +30,14 @@ Step 2: Grid agents + key frame agent (no audio agent)
 Sequential: Synthesize → write analysis document → cleanup
 ```
 
+## Commercial sensory passes
+
+Use the [commercial analysis guide](commercial-analysis.md) for product ads. Keep these notes independent until both passes finish.
+
+1. Give the visual reviewer muted grids and frames only. Record time ranges, reflections, motion continuity, grip, possible staging and three to five descriptors. Request closer frames around short interactions when sampling misses contact.
+2. Give the sound reviewer audio alone when permitted. Record three to five descriptors and timecode audible contact, voice, music and changes in level. Distinguish listening from transcript or meter evidence. Flag masking and possible Foley. Mark unavailable audio explicitly.
+3. During synthesis, align both records by timestamp. Check the moment before and after contact. Keep mismatches and alternative causes in the audit. Pair a measurable hypothesis with each key interaction, then check external specifications separately.
+
 ## Subagent Prompts
 
 ### Grid Analysis Agent Prompt Template
