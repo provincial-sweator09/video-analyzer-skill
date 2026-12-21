@@ -10,6 +10,46 @@ A fresh Codex session received the video link and research requirements without 
 
 **Buy the 17e if you need a replacement, want iOS and routinely run short of local storage.** Its strongest case is the combination of 256 GB and magnetic accessories at the old entry price. If your 16e struggles to last the day, check its battery health and service cost before upgrading. For cramped interiors or large groups, spend on a wider lens before spending on editing features.
 
+## 1. Commercial Metadata
+
+- **Brand & Product Name** — Apple iPhone 17e
+- **Product Category** — Smartphone
+- **Video Source / URL** — [Retailer spot, third-party upload](https://youtu.be/mX8TUbotbOw)
+- **Commercial Duration** — 60 seconds
+- **Target Audience / Persona** — Buyers replacing an older phone who value storage, photos and convenient accessories.
+- **Core Value Proposition** — The ad uses everyday tasks to reassure buyers that a lower-priced iPhone still feels capable.
+
+Sensory review by OpenAI Codex (GPT-6.3 Astra, `gpt-6.3-astra`). Separate reviewers examined muted frames sampled twice per second and listened to the full mixed track without images. Times are approximate. Audience and emotional readings are inferred.
+
+## 2. Post-Production Audit Checklist
+
+- [x] **Audio Check** — Small taps and a two-note ping fall over the accessory sequence. They share the beat with the music. A raw attachment sound is unavailable.
+- [x] **Lighting & Color Check** — The white field and soft highlights simplify the outline. They cannot establish roughness or slip resistance.
+- [x] **Speed & Motion Check** — Successive accessory placements and photo edits skip intermediate states. Screen time cannot serve as a stopwatch for attachment or processing.
+- [ ] **Actor Grip Check** — Inapplicable to the graphic demonstrations. No continuous hand operation reveals pressure, reach or wrist effort.
+
+## 3. Kansei Extraction (Emotional & Sensory Profile)
+
+- **Visual-Only Impression** — Crisp, airy, precise, polished.
+- **Audio-Only Impression** — Nimble, tactile, playful, propulsive.
+- **Primary Target Kansei Words** — Effortless, precise, forgiving.
+
+## 4. Cross-Modal Feature Mapping Table
+
+Confidence applies to the stated property. Measurements below are proposed unless a source is identified.
+
+| Timestamp | Hero Interaction | Observed Audio-Visual Cue | Target Kansei Word | Inferred Physical / Engineering Spec | Confidence and reason |
+|---|---|---|---|---|---|
+| 0:19–0:21.5 | Wallet and charging puck align | Graphic placements coincide with taps and a ping. | Effortless | [Apple confirms MagSafe](https://www.apple.com/iphone-17e/specs/). Measure tolerated lateral offset (mm) and release force (N). | High for magnetic compatibility. Low for force and alignment range because the graphic omits the approach path. |
+| 0:39–0:41.5 | Portrait focus changes | Child and cat exchange sharpness over rhythmic knocks. | Forgiving | Measure correct subject selections and edge errors on difficult portraits. | Medium for a usable subject switch. The selected image gives no failure rate for overlapping subjects. |
+| 0:44.5–0:46 | Pool float disappears | A ring traces the object as the beat builds. | Precise | Measure processing latency (ms) and visible reconstruction errors. | Low for speed and complex textures. A cut can hide computation and the example uses a simple background. |
+
+## 5. Surrogate Validation & Next Steps
+
+- **Physical Benchmark Items to Source** — Compare the 17e and 17 with one compatible charging puck and matching case thickness. Use a 16e without a magnetic case as a placement control.
+- **Key Engineering Hypotheses to Test** — Vary starting offset and record charging starts within two seconds. Measure peak pull-off force at fixed speed. Compare latency and error rates across the same portrait and cleanup tasks using the criteria below.
+- **Blind Panel Test Notes** — Not run. Show masked accessory clips in random order with sound, muted and with delayed taps. Collect 1–7 ease ratings before a one-handed placement task. A sound-only advantage would indicate an editing contribution.
+
 ## How the minute sells value
 
 I downloaded the [linked upload](https://www.youtube.com/watch?v=mX8TUbotbOw) with yt-dlp, joining streams 134 and 140. I examined 120 frames sampled twice a second across the 60.14-second file and measured the soundtrack directly using a spectrogram and one-second root mean square levels after mono conversion at 16 kHz. Times are approximate. Brief cuts can fall between samples. The independent review measured signal levels and rhythm. A subsequent listen to the full track confirmed that the feature claims appear in text. Bright opening chimes give way to a heavier beat, then sparse percussion during the focus demonstration. A brief vocal interjection accompanies the game footage. The emotional readings are hypotheses.

@@ -2,6 +2,46 @@
 
 [Watch the 30-second commercial](https://www.youtube.com/watch?v=eM0HmZ24RGA) · 20 December 2026
 
+## 1. Commercial Metadata
+
+- **Brand & Product Name** — SkinnyPop Original Popcorn, *Popular for a Reason*
+- **Product Category** — Ready-to-eat salted popcorn
+- **Video Source / URL** — [Hotel commercial](https://youtu.be/eM0HmZ24RGA)
+- **Commercial Duration** — 30 seconds
+- **Target Audience / Persona** — Travelers, everyday snackers and people choosing a shareable bag.
+- **Core Value Proposition** — Instant recognition and the desire to join in lead the story. Eating straight from an open bag is the functional benefit on display.
+
+Sensory review by OpenAI Codex (GPT-6.3 Astra, `gpt-6.3-astra`). Separate reviewers examined muted frames sampled twice per second and listened to the full mixed track without images. Times are approximate. Audience and emotional readings are inferred.
+
+## 2. Post-Production Audit Checklist
+
+- [x] **Audio Check** — Crinkling and a crunch fill conversational gaps near 0:24–0:28. With little audible music the sounds are prominent, but the mixed track cannot separate packaging noise from added effects.
+- [x] **Lighting & Color Check** — Warm lobby lamps and the closing bowl make the popcorn look inviting. Exposure, arrangement and perspective prevent estimates of kernel density or oil coverage.
+- [x] **Speed & Motion Check** — Reverse angles interrupt the handoff. The bag arrives open, so neither opening effort nor elapsed time from a sealed bag to a bite is visible.
+- [x] **Actor Grip Check** — The guest clasps the bag near its base. The clerk reaches inside. Cuts hide fingertip contact and film deformation, leaving grip pressure and seam strength unknown.
+
+## 3. Kansei Extraction (Emotional & Sensory Profile)
+
+- **Visual-Only Impression** — Warm, conversational, playful, awkward.
+- **Audio-Only Impression** — Intimate, conversational, awkward, deadpan.
+- **Primary Target Kansei Words** — Familiar, effortless, satisfying.
+
+## 4. Cross-Modal Feature Mapping Table
+
+Confidence applies to the stated property. Measurements below are proposed unless a source is identified.
+
+| Timestamp | Hero Interaction | Observed Audio-Visual Cue | Target Kansei Word | Inferred Physical / Engineering Spec | Confidence and reason |
+|---|---|---|---|---|---|
+| 0:02–0:03 | Guest eats during check-in | Fingers move to the mouth over voices and faint rustle. | Effortless | Measure time to retrieve a portion one-handed and spilled mass (g) from an open bag. | Medium for immediate access because the action is shown. Low for spill resistance outside this take. |
+| 0:15–0:18 | Guest holds the bag at the desk | Hands surround the lower bag and the front remains readable during name corrections. | Familiar | Measure the visible logo area under typical grips and correct recognition time (s). | Medium for visibility in this pose. Deliberate orientation could inflate recognition. |
+| 0:24.5–0:27.5 | Clerk reaches in and eats | Crinkle and crunch accompany the handoff. | Satisfying | Measure kernel fracture force (N) and acoustic peaks per bite with packaging removed. | Low. Film noise, editing and microphone position could all amplify crispness. |
+
+## 5. Surrogate Validation & Next Steps
+
+- **Physical Benchmark Items to Source** — Compare fresh Original, a matched salted competitor and a sample held open for a fixed interval at recorded humidity. Retain empty bags to record their sound separately.
+- **Key Engineering Hypotheses to Test** — Compare spill mass over repeated one-handed reaches at equal fill. Measure fracture force and sound peaks under fixed compression. Test whether those measures predict blinded crispness ratings across lots.
+- **Blind Panel Test Notes** — Not run. Mask branding and randomize the handoff with its original track, muted and with bag rustle alone. Collect 1–7 expected crispness ratings, then compare with a separate blind tasting.
+
 ## Executive summary
 
 The receptionist can name the popcorn in seconds. She still can’t get Jennifer Aniston’s name right after Aniston says it twice. The joke gives SkinnyPop two distinct selling points. **Recognition gets the bag noticed. The desire for another handful is what could earn a repeat purchase.**
