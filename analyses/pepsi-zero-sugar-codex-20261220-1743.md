@@ -4,6 +4,46 @@
 
 [Watch the 30-second Super Bowl LX spot](https://www.youtube.com/watch?v=7vKCq52wWUY) · US market · December 20, 2026
 
+## 1. Commercial Metadata
+
+- **Brand & Product Name** — Pepsi Zero Sugar, *The Choice*
+- **Product Category** — Zero-sugar carbonated cola
+- **Video Source / URL** — [Super Bowl LX cut](https://youtu.be/7vKCq52wWUY)
+- **Commercial Duration** — 30 seconds
+- **Target Audience / Persona** — Cola loyalists curious about switching, especially buyers who already choose zero sugar.
+- **Core Value Proposition** — A blind choice promises enjoyable flavor. The stronger emotional promise is freedom to change a familiar order in public.
+
+Sensory review by OpenAI Codex (GPT-6.3 Astra, `gpt-6.3-astra`). Separate reviewers examined muted frames sampled twice per second and listened to the full mixed track without images. Times are approximate. Audience and emotional readings are inferred.
+
+## 2. Post-Production Audit Checklist
+
+- [x] **Audio Check** — A clink precedes the reveal. The later slam coincides with a musical entrance. Neither can be isolated as a recording of the container.
+- [x] **Lighting & Color Check** — The room shifts from white to warm amber to saturated blue. Backlighting makes ice and highlights conspicuous and leaves liquid density unresolved.
+- [x] **Speed & Motion Check** — Cuts replace the tasting procedure with a reaction. The glass arrives in a separate shot, so its motion says little about pour rate or viscosity.
+- [ ] **Actor Grip Check** — Inapplicable to the bear’s animated paw. A real hand places the glass, but the shot cannot establish can grip force or balance.
+
+## 3. Kansei Extraction (Emotional & Sensory Profile)
+
+- **Visual-Only Impression** — Absurd, expressive, theatrical, celebratory.
+- **Audio-Only Impression** — Sparse, wry, buoyant, triumphant.
+- **Primary Target Kansei Words** — Refreshing, reassuring, liberating.
+
+## 4. Cross-Modal Feature Mapping Table
+
+Confidence applies to the stated property. Measurements below are proposed unless a source is identified.
+
+| Timestamp | Hero Interaction | Observed Audio-Visual Cue | Target Kansei Word | Inferred Physical / Engineering Spec | Confidence and reason |
+|---|---|---|---|---|---|
+| 0:00–0:02 | Can touches the counter | Short clink in a quiet room | Reassuring | Compare contact sound decay (ms) at equal fill and placement speed. | Low. The counter and Foley could dominate the sound. |
+| 0:15–0:16 | A glass joins the can | Ice catches warm light under chatter and music. | Refreshing | Test temperature (°C), dissolved CO₂ (g/L) and perceived bite after pouring. | Low. Ice is visible, but the starting temperature and gas content are unknown. |
+| 0:28–0:30 | A bear drinks in public | Raised can, singing and crowd noise | Liberating | Test whether a clean finish predicts willingness to choose the labeled can again. Track residual sweetness after 30 seconds. | Low. The performance expresses social acceptance without evidence of aftertaste. |
+
+## 5. Surrogate Validation & Next Steps
+
+- **Physical Benchmark Items to Source** — Use matched US Pepsi Zero Sugar and Coke Zero Sugar cans, identical glasses, a fixed ice mass and a partially degassed control.
+- **Key Engineering Hypotheses to Test** — Measure CO₂ loss over 15 minutes and sweetness persistence at 30 seconds. Check whether lower retained gas reduces bite ratings and whether a shorter finish predicts higher late-serving liking within tasters.
+- **Blind Panel Test Notes** — Not run. Randomize logo-masked glass shots with and without the music. Rate expected refreshment from 1 to 7. Compare those predictions with ratings after blind tasting. The concert sequence can test social appeal separately.
+
 ## What Pepsi is asking people to change
 
 **The bear decides what tastes good in five seconds. It takes the other 25 seconds to decide who can see him drinking it.** Pepsi spends most of the commercial on the social cost of changing a familiar order. A therapist offers reassurance, a second bear offers company, and an arena crowd turns an awkward discovery into a public celebration.
